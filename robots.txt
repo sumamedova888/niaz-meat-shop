@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://niaz.ge/sitemap.xml
